@@ -4,7 +4,7 @@
       "command": "npx",
       "args": ["-y", "@modelcontextprotocol/server-memory"],
       "env": {
-        "MEMORY_FILE_PATH": "C:\\Users\\smuga\\Code\\QueensDomainVibes\\.agents\\knowledge_graph.jsonl"
+        "MEMORY_FILE_PATH": "/absolute/path/to/QueensDomainVibes/.agents/knowledge_graph.jsonl"
       }
     }
   }
