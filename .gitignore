@@ -1,0 +1,26 @@
+# Build output & IDE
+build/
+out/
+.vs/
+.cache/
+*.user
+CMakeUserPresets.json
+compile_commands.json
+
+# Game / third-party binaries, dumps and runtime logs (never commit)
+*.dll
+*.exe
+*.pdb
+*.pak
+*.uasset
+*.uexp
+*.dmp
+*.log
+
+# Local agent / MCP wiring (machine-specific paths)
+.agents/mcp_config.json
+.agents/workflow-agent-context.md
+.mcp.json
+
+# Pipeline scratch artifacts
+_artifacts/
