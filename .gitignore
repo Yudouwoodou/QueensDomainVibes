@@ -1,6 +1,8 @@
 # Build output & IDE
 build/
 out/
+bin/
+obj/
 .vs/
 .cache/
 *.user
@@ -16,6 +18,9 @@ compile_commands.json
 *.uexp
 *.dmp
 *.log
+
+# Local settings of the companion program
+QueensDomainVibes.config.json
 
 # Local agent / MCP wiring (machine-specific paths)
 .agents/mcp_config.json
